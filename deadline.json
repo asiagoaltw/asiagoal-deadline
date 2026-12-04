@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-03 13:38:47",
-  "total": 28,
+  "updated": "2026-12-04 11:03:25",
+  "total": 32,
   "groups": [
     {
       "date": "2026/12/3",
@@ -37,7 +37,7 @@
           "photo": "https://image.bvshop.tw/6240/product/6240_6ad7088868878.jpg.webp"
         }
       ],
-      "days_left": 0
+      "days_left": -1
     },
     {
       "date": "2026/12/7",
@@ -80,7 +80,7 @@
           "photo": "https://image.bvshop.tw/6240/product/6240_6abcda7a83f8c.jpg.webp"
         }
       ],
-      "days_left": 4
+      "days_left": 3
     },
     {
       "date": "2026/12/10",
@@ -117,7 +117,7 @@
           "photo": "https://image.bvshop.tw/6240/product/6240_6af6a23a29b5d.jpg.webp"
         }
       ],
-      "days_left": 7
+      "days_left": 6
     },
     {
       "date": "2026/12/11",
@@ -136,7 +136,7 @@
           "photo": "https://image.bvshop.tw/6240/product/6240_6aeaeb90cf8ca.jpg.webp"
         }
       ],
-      "days_left": 8
+      "days_left": 7
     },
     {
       "date": "2026/12/15",
@@ -149,7 +149,7 @@
           "photo": "https://image.bvshop.tw/6240/product/6240_6ac7192fd7a64.jpg.webp"
         }
       ],
-      "days_left": 12
+      "days_left": 11
     },
     {
       "date": "2026/12/30",
@@ -168,7 +168,7 @@
           "photo": "https://image.bvshop.tw/6240/product/6240_6b053a4b123c3.jpg.webp"
         }
       ],
-      "days_left": 27
+      "days_left": 26
     },
     {
       "date": "2027/1/4",
@@ -181,12 +181,30 @@
           "photo": "https://image.bvshop.tw/6240/product/6240_6ae2ca9aa4ccc.jpg.webp"
         }
       ],
-      "days_left": 32
+      "days_left": 31
     },
     {
       "date": "2027/1/7",
-      "count": 3,
+      "count": 7,
       "items": [
+        {
+          "title": "27年5月 1/10 創彩少女庭園 佐伯律花 校慶女僕服 組裝模型(JK082)",
+          "url": "https://www.asiagoal.com.tw/item/JK082",
+          "price": 1470,
+          "photo": "https://image.bvshop.tw/6240/product/6240_6b110c3d4508d.jpg.webp"
+        },
+        {
+          "title": "27年5月 Frame Arms Girl 機甲少女 獵刃 Swimsuit Ver. 組裝模型",
+          "url": "https://www.asiagoal.com.tw/item/FG123",
+          "price": 1500,
+          "photo": "https://image.bvshop.tw/6240/product/6240_6b110be706823.jpg.webp"
+        },
+        {
+          "title": "27年6月 1/10 創彩少女庭園 佐伯律花 校慶女僕服 夢想風 星夜貓咪Ver. 組裝模型(JK117)",
+          "url": "https://www.asiagoal.com.tw/item/JK117",
+          "price": 1470,
+          "photo": "https://image.bvshop.tw/6240/product/6240_6b110c8ad106e.jpg.webp"
+        },
         {
           "title": "27年6月 心推工坊 沉默之丘f 深水雛子 完成品",
           "url": "https://www.asiagoal.com.tw/item/GP056",
@@ -200,13 +218,19 @@
           "photo": "https://image.bvshop.tw/6240/product/6240_6af570de6ea09.jpg.webp"
         },
         {
+          "title": "27年7月 1/8 空之軌跡 the 1st 克蘿賽・琳茲 PVC",
+          "url": "https://www.asiagoal.com.tw/item/PV447",
+          "price": 4895,
+          "photo": "https://image.bvshop.tw/6240/product/6240_6b110ce1a2e2d.jpg.webp"
+        },
+        {
           "title": "27年8月 壽屋 劇場版來自深淵：覺醒的神秘 娜娜奇 PVC",
           "url": "https://www.asiagoal.com.tw/item/PV515",
           "price": 2330,
           "photo": "https://image.bvshop.tw/6240/product/6240_6ae2cb3e3f0e2.jpg.webp"
         }
       ],
-      "days_left": 35
+      "days_left": 34
     },
     {
       "date": "2027/1/14",
@@ -219,7 +243,7 @@
           "photo": "https://image.bvshop.tw/6240/product/6240_6b08f9a046cd2.jpg.webp"
         }
       ],
-      "days_left": 42
+      "days_left": 41
     },
     {
       "date": "2027/1/19",
@@ -232,7 +256,7 @@
           "photo": "https://image.bvshop.tw/6240/product/6240_6b08f9dcddbb4.jpg.webp"
         }
       ],
-      "days_left": 47
+      "days_left": 46
     },
     {
       "date": "2027/1/21",
@@ -245,7 +269,7 @@
           "photo": "https://image.bvshop.tw/6240/product/6240_6abb8adda243d.jpg.webp"
         }
       ],
-      "days_left": 49
+      "days_left": 48
     }
   ]
 }
