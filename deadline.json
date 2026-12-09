@@ -1,50 +1,7 @@
 {
-  "updated": "2026-12-08 09:11:24",
-  "total": 27,
+  "updated": "2026-12-09 12:03:58",
+  "total": 23,
   "groups": [
-    {
-      "date": "2026/12/7",
-      "count": 6,
-      "items": [
-        {
-          "title": "27年6月 1/6 天降之物 寧芙 PVC",
-          "url": "https://www.asiagoal.com.tw/item/PV518",
-          "price": 2600,
-          "photo": "https://image.bvshop.tw/6240/product/6240_6aeaaf8d2569f.jpg.webp"
-        },
-        {
-          "title": "27年6月 1/7 守護甜心! 日奈森亞夢 制服Ver. PVC",
-          "url": "https://www.asiagoal.com.tw/item/KO06431",
-          "price": 4840,
-          "photo": "https://image.bvshop.tw/6240/product/6240_6af6cdec8d56b.jpg.webp"
-        },
-        {
-          "title": "27年6月 1/7 用【循環利息】強制收回借出的魔力 凜佳 PVC",
-          "url": "https://www.asiagoal.com.tw/item/PV436",
-          "price": 3520,
-          "photo": "https://image.bvshop.tw/6240/product/6240_6af2d37798be7.jpg.webp"
-        },
-        {
-          "title": "27年8月 FINAL FANTASY X ADORABLE ARTS 優娜",
-          "url": "https://www.asiagoal.com.tw/item/4988601284578",
-          "price": 1850,
-          "photo": "https://image.bvshop.tw/6240/product/6240_6b000be82cde0.jpg.webp"
-        },
-        {
-          "title": "27年8月 FINAL FANTASY X ADORABLE ARTS 提達",
-          "url": "https://www.asiagoal.com.tw/item/4988601284561",
-          "price": 1850,
-          "photo": "https://image.bvshop.tw/6240/product/6240_6b000ba6d945e.jpg.webp"
-        },
-        {
-          "title": "27年9月 Design COCO 1/7 蔚藍檔案 桐生桔梗 泳裝 PVC",
-          "url": "https://www.asiagoal.com.tw/item/COCO104",
-          "price": 4150,
-          "photo": "https://image.bvshop.tw/6240/product/6240_6abcda7a83f8c.jpg.webp"
-        }
-      ],
-      "days_left": -1
-    },
     {
       "date": "2026/12/10",
       "count": 5,
@@ -80,7 +37,7 @@
           "photo": "https://image.bvshop.tw/6240/product/6240_6af6a23a29b5d.jpg.webp"
         }
       ],
-      "days_left": 2
+      "days_left": 1
     },
     {
       "date": "2026/12/11",
@@ -99,7 +56,7 @@
           "photo": "https://image.bvshop.tw/6240/product/6240_6aeaeb90cf8ca.jpg.webp"
         }
       ],
-      "days_left": 3
+      "days_left": 2
     },
     {
       "date": "2026/12/15",
@@ -112,7 +69,7 @@
           "photo": "https://image.bvshop.tw/6240/product/6240_6ac7192fd7a64.jpg.webp"
         }
       ],
-      "days_left": 7
+      "days_left": 6
     },
     {
       "date": "2026/12/30",
@@ -131,7 +88,7 @@
           "photo": "https://image.bvshop.tw/6240/product/6240_6b053a4b123c3.jpg.webp"
         }
       ],
-      "days_left": 22
+      "days_left": 21
     },
     {
       "date": "2027/1/4",
@@ -144,12 +101,24 @@
           "photo": "https://image.bvshop.tw/6240/product/6240_6ae2ca9aa4ccc.jpg.webp"
         }
       ],
-      "days_left": 27
+      "days_left": 26
     },
     {
       "date": "2027/1/7",
-      "count": 7,
+      "count": 9,
       "items": [
+        {
+          "title": "27年4月 RAY STUDIO Beacon 系列模型刻線刀",
+          "url": "https://www.asiagoal.com.tw/item/gn307gn308gn309",
+          "price": 1595,
+          "photo": "https://image.bvshop.tw/6240/product/6240_6b18cfd5afbe5.jpg.webp"
+        },
+        {
+          "title": "27年4月 RAY STUDIO 重型精密鑷子",
+          "url": "https://www.asiagoal.com.tw/item/gn301gn302",
+          "price": 390,
+          "photo": "https://image.bvshop.tw/6240/product/6240_6b18d09c57a97.jpg.webp"
+        },
         {
           "title": "27年5月 1/10 創彩少女庭園 佐伯律花 校慶女僕服 組裝模型(JK082)",
           "url": "https://www.asiagoal.com.tw/item/JK082",
@@ -193,7 +162,7 @@
           "photo": "https://image.bvshop.tw/6240/product/6240_6ae2cb3e3f0e2.jpg.webp"
         }
       ],
-      "days_left": 30
+      "days_left": 29
     },
     {
       "date": "2027/1/14",
@@ -206,7 +175,7 @@
           "photo": "https://image.bvshop.tw/6240/product/6240_6b08f9a046cd2.jpg.webp"
         }
       ],
-      "days_left": 37
+      "days_left": 36
     },
     {
       "date": "2027/1/19",
@@ -219,7 +188,7 @@
           "photo": "https://image.bvshop.tw/6240/product/6240_6b08f9dcddbb4.jpg.webp"
         }
       ],
-      "days_left": 42
+      "days_left": 41
     },
     {
       "date": "2027/1/21",
@@ -232,7 +201,7 @@
           "photo": "https://image.bvshop.tw/6240/product/6240_6abb8adda243d.jpg.webp"
         }
       ],
-      "days_left": 44
+      "days_left": 43
     }
   ]
 }
