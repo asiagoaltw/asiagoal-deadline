@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-10 13:59:12",
-  "total": 24,
+  "updated": "2026-12-11 14:44:03",
+  "total": 34,
   "groups": [
     {
       "date": "2026/12/10",
@@ -37,7 +37,7 @@
           "photo": "https://image.bvshop.tw/6240/product/6240_6af6a23a29b5d.jpg.webp"
         }
       ],
-      "days_left": 0
+      "days_left": -1
     },
     {
       "date": "2026/12/11",
@@ -56,7 +56,7 @@
           "photo": "https://image.bvshop.tw/6240/product/6240_6aeaeb90cf8ca.jpg.webp"
         }
       ],
-      "days_left": 1
+      "days_left": 0
     },
     {
       "date": "2026/12/15",
@@ -69,12 +69,37 @@
           "photo": "https://image.bvshop.tw/6240/product/6240_6ac7192fd7a64.jpg.webp"
         }
       ],
-      "days_left": 5
+      "days_left": 4
+    },
+    {
+      "date": "2026/12/23",
+      "count": 1,
+      "items": [
+        {
+          "title": "27年4月 核誠治造X哮星 交錯戰線 機神克拉達COLADA 組裝模型",
+          "url": "https://www.asiagoal.com.tw/item/4934054109685",
+          "price": 2860,
+          "photo": "https://image.bvshop.tw/6240/product/6240_6b1b98fb80a97.jpg.webp"
+        }
+      ],
+      "days_left": 12
     },
     {
       "date": "2026/12/30",
-      "count": 2,
+      "count": 5,
       "items": [
+        {
+          "title": "27年5月 1/10 創彩少女庭園 裝扮用身體【M】丹寧風格 組裝模型",
+          "url": "https://www.asiagoal.com.tw/item/4934054086849",
+          "price": 720,
+          "photo": "https://image.bvshop.tw/6240/product/6240_6b1b98715574a.jpg.webp"
+        },
+        {
+          "title": "27年5月 1/10 創彩少女庭園 裝扮鞋 Vol.2【M】過膝靴、中筒靴、娃娃鞋 組裝模型",
+          "url": "https://www.asiagoal.com.tw/item/4934054088249",
+          "price": 465,
+          "photo": "https://image.bvshop.tw/6240/product/6240_6b1b98ab3f686.jpg.webp"
+        },
         {
           "title": "27年5月 心推工坊Mini  新世紀福音戰士新劇場版 渚薰 完成品",
           "url": "https://www.asiagoal.com.tw/item/QA039",
@@ -86,9 +111,15 @@
           "url": "https://www.asiagoal.com.tw/item/QA042",
           "price": 360,
           "photo": "https://image.bvshop.tw/6240/product/6240_6b053a4b123c3.jpg.webp"
+        },
+        {
+          "title": "27年8月 1/24 Hexa Gear 六角機牙 定義裝甲 VT1 組裝模型",
+          "url": "https://www.asiagoal.com.tw/item/4934054064892",
+          "price": 1345,
+          "photo": "https://image.bvshop.tw/6240/product/6240_6b1b9785cd076.jpg.webp"
         }
       ],
-      "days_left": 20
+      "days_left": 19
     },
     {
       "date": "2026/12/31",
@@ -101,7 +132,7 @@
           "photo": "https://image.bvshop.tw/6240/product/6240_6b1a3e61db388.jpg.webp"
         }
       ],
-      "days_left": 21
+      "days_left": 20
     },
     {
       "date": "2027/1/4",
@@ -114,11 +145,11 @@
           "photo": "https://image.bvshop.tw/6240/product/6240_6ae2ca9aa4ccc.jpg.webp"
         }
       ],
-      "days_left": 25
+      "days_left": 24
     },
     {
       "date": "2027/1/7",
-      "count": 9,
+      "count": 11,
       "items": [
         {
           "title": "27年4月 RAY STUDIO Beacon 系列模型刻線刀",
@@ -169,18 +200,48 @@
           "photo": "https://image.bvshop.tw/6240/product/6240_6b110ce1a2e2d.jpg.webp"
         },
         {
+          "title": "27年8月 1/12 洛克人X  艾克斯 組裝模型 (KP628)",
+          "url": "https://www.asiagoal.com.tw/item/4934054037544",
+          "price": 1365,
+          "photo": "https://image.bvshop.tw/6240/product/6240_6b1b994abbb3a.jpg.webp"
+        },
+        {
+          "title": "27年8月 1/72 ZOIDS RZ-046 高速影狐 MARKING PLUS Ver .組裝模型 (ZD145Y)",
+          "url": "https://www.asiagoal.com.tw/item/4934054098460",
+          "price": 1310,
+          "photo": "https://image.bvshop.tw/6240/product/6240_6b1b99a134859.jpg.webp"
+        },
+        {
           "title": "27年8月 壽屋 劇場版來自深淵：覺醒的神秘 娜娜奇 PVC",
           "url": "https://www.asiagoal.com.tw/item/PV515",
           "price": 2330,
           "photo": "https://image.bvshop.tw/6240/product/6240_6ae2cb3e3f0e2.jpg.webp"
         }
       ],
-      "days_left": 28
+      "days_left": 27
     },
     {
       "date": "2027/1/14",
-      "count": 1,
+      "count": 4,
       "items": [
+        {
+          "title": "27年5月 1/10 創彩少女庭園 娃娃眼臉部零件【佐伯律花①】組裝模型",
+          "url": "https://www.asiagoal.com.tw/item/4934054089529",
+          "price": 520,
+          "photo": "https://image.bvshop.tw/6240/product/6240_6b1b969c76bdf.jpg.webp"
+        },
+        {
+          "title": "27年5月 1/10 創彩少女庭園 娃娃眼臉部零件【小鳥遊曆①】組裝模型",
+          "url": "https://www.asiagoal.com.tw/item/4934054089536",
+          "price": 520,
+          "photo": "https://image.bvshop.tw/6240/product/6240_6b1b96d845cd7.jpg.webp"
+        },
+        {
+          "title": "27年5月 1/10 創彩少女庭園 娃娃眼臉部零件【結城圓①】組裝模型",
+          "url": "https://www.asiagoal.com.tw/item/4934054089512",
+          "price": 520,
+          "photo": "https://image.bvshop.tw/6240/product/6240_6b1b9655c7c39.jpg.webp"
+        },
         {
           "title": "27年6月 1/6 零之使魔 露易絲 睡衣Ver. PVC",
           "url": "https://www.asiagoal.com.tw/item/PV469",
@@ -188,7 +249,7 @@
           "photo": "https://image.bvshop.tw/6240/product/6240_6b08f9a046cd2.jpg.webp"
         }
       ],
-      "days_left": 35
+      "days_left": 34
     },
     {
       "date": "2027/1/19",
@@ -201,7 +262,7 @@
           "photo": "https://image.bvshop.tw/6240/product/6240_6b08f9dcddbb4.jpg.webp"
         }
       ],
-      "days_left": 40
+      "days_left": 39
     },
     {
       "date": "2027/1/21",
@@ -214,7 +275,20 @@
           "photo": "https://image.bvshop.tw/6240/product/6240_6abb8adda243d.jpg.webp"
         }
       ],
-      "days_left": 42
+      "days_left": 41
+    },
+    {
+      "date": "2027/1/29",
+      "count": 1,
+      "items": [
+        {
+          "title": "27年6月 1/72 ZOIDS 洛伊德 RZ-007 長牙獅 Ver.2.0 組裝模型",
+          "url": "https://www.asiagoal.com.tw/item/4934054070701",
+          "price": 2530,
+          "photo": "https://image.bvshop.tw/6240/product/6240_6b1b9726b220b.jpg.webp"
+        }
+      ],
+      "days_left": 49
     }
   ]
 }
