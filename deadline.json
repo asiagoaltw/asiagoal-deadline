@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14 10:38:05",
+  "updated": "2026-12-15 09:46:31",
   "total": 27,
   "groups": [
     {
@@ -13,7 +13,7 @@
           "photo": "https://image.bvshop.tw/6240/product/6240_6ac7192fd7a64.jpg.webp"
         }
       ],
-      "days_left": 1
+      "days_left": 0
     },
     {
       "date": "2026/12/23",
@@ -26,7 +26,7 @@
           "photo": "https://image.bvshop.tw/6240/product/6240_6b1b98fb80a97.jpg.webp"
         }
       ],
-      "days_left": 9
+      "days_left": 8
     },
     {
       "date": "2026/12/30",
@@ -63,7 +63,7 @@
           "photo": "https://image.bvshop.tw/6240/product/6240_6b1b9785cd076.jpg.webp"
         }
       ],
-      "days_left": 16
+      "days_left": 15
     },
     {
       "date": "2026/12/31",
@@ -76,7 +76,7 @@
           "photo": "https://image.bvshop.tw/6240/product/6240_6b1a3e61db388.jpg.webp"
         }
       ],
-      "days_left": 17
+      "days_left": 16
     },
     {
       "date": "2027/1/4",
@@ -89,7 +89,7 @@
           "photo": "https://image.bvshop.tw/6240/product/6240_6ae2ca9aa4ccc.jpg.webp"
         }
       ],
-      "days_left": 21
+      "days_left": 20
     },
     {
       "date": "2027/1/7",
@@ -162,7 +162,7 @@
           "photo": "https://image.bvshop.tw/6240/product/6240_6ae2cb3e3f0e2.jpg.webp"
         }
       ],
-      "days_left": 24
+      "days_left": 23
     },
     {
       "date": "2027/1/14",
@@ -193,7 +193,7 @@
           "photo": "https://image.bvshop.tw/6240/product/6240_6b08f9a046cd2.jpg.webp"
         }
       ],
-      "days_left": 31
+      "days_left": 30
     },
     {
       "date": "2027/1/19",
@@ -206,7 +206,7 @@
           "photo": "https://image.bvshop.tw/6240/product/6240_6b08f9dcddbb4.jpg.webp"
         }
       ],
-      "days_left": 36
+      "days_left": 35
     },
     {
       "date": "2027/1/21",
@@ -219,7 +219,7 @@
           "photo": "https://image.bvshop.tw/6240/product/6240_6abb8adda243d.jpg.webp"
         }
       ],
-      "days_left": 38
+      "days_left": 37
     },
     {
       "date": "2027/1/29",
@@ -232,7 +232,7 @@
           "photo": "https://image.bvshop.tw/6240/product/6240_6b1b9726b220b.jpg.webp"
         }
       ],
-      "days_left": 46
+      "days_left": 45
     }
   ]
 }
