@@ -1,7 +1,50 @@
 {
-  "updated": "2026-12-21 09:20:17",
-  "total": 39,
+  "updated": "2026-12-21 12:00:26",
+  "total": 45,
   "groups": [
+    {
+      "date": "2026/12/22",
+      "count": 6,
+      "items": [
+        {
+          "title": "27年Q2 6吋 洛克人 氣力人 可動公仔",
+          "url": "https://www.asiagoal.com.tw/item/801310369425",
+          "price": 879,
+          "photo": "https://image.bvshop.tw/6240/product/6240_6b28a2cb337c3.jpg.webp"
+        },
+        {
+          "title": "27年Q2 6吋 洛克人 炸彈人 可動公仔",
+          "url": "https://www.asiagoal.com.tw/item/801310369432",
+          "price": 879,
+          "photo": "https://image.bvshop.tw/6240/product/6240_6b28a30916ece.jpg.webp"
+        },
+        {
+          "title": "27年Q2 6吋 洛克人 萊西 可動公仔",
+          "url": "https://www.asiagoal.com.tw/item/801310369418",
+          "price": 879,
+          "photo": "https://image.bvshop.tw/6240/product/6240_6b28a2796c4c2.jpg.webp"
+        },
+        {
+          "title": "27年Q2 快打炫風 Alpha 春麗 可動公仔",
+          "url": "https://www.asiagoal.com.tw/item/801310364413",
+          "price": 879,
+          "photo": "https://image.bvshop.tw/6240/product/6240_6b28a3b154c46.jpg.webp"
+        },
+        {
+          "title": "27年Q2 快打炫風 Alpha 納修 可動公仔",
+          "url": "https://www.asiagoal.com.tw/item/801310364420",
+          "price": 879,
+          "photo": "https://image.bvshop.tw/6240/product/6240_6b28a4189f1a4.jpg.webp"
+        },
+        {
+          "title": "27年Q2 快打炫風 Alpha 隆 可動公仔",
+          "url": "https://www.asiagoal.com.tw/item/801310364406",
+          "price": 879,
+          "photo": "https://image.bvshop.tw/6240/product/6240_6b28a36dd2a57.jpg.webp"
+        }
+      ],
+      "days_left": 1
+    },
     {
       "date": "2026/12/23",
       "count": 2,
