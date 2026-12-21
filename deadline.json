@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-18 10:29:50",
-  "total": 31,
+  "updated": "2026-12-21 09:20:17",
+  "total": 39,
   "groups": [
     {
       "date": "2026/12/23",
@@ -19,7 +19,7 @@
           "photo": "https://image.bvshop.tw/6240/product/6240_6b1b98fb80a97.jpg.webp"
         }
       ],
-      "days_left": 5
+      "days_left": 2
     },
     {
       "date": "2026/12/30",
@@ -56,7 +56,7 @@
           "photo": "https://image.bvshop.tw/6240/product/6240_6b1b9785cd076.jpg.webp"
         }
       ],
-      "days_left": 12
+      "days_left": 9
     },
     {
       "date": "2026/12/31",
@@ -69,7 +69,7 @@
           "photo": "https://image.bvshop.tw/6240/product/6240_6b1a3e61db388.jpg.webp"
         }
       ],
-      "days_left": 13
+      "days_left": 10
     },
     {
       "date": "2027/1/4",
@@ -82,7 +82,7 @@
           "photo": "https://image.bvshop.tw/6240/product/6240_6ae2ca9aa4ccc.jpg.webp"
         }
       ],
-      "days_left": 17
+      "days_left": 14
     },
     {
       "date": "2027/1/7",
@@ -167,7 +167,7 @@
           "photo": "https://image.bvshop.tw/6240/product/6240_6ae2cb3e3f0e2.jpg.webp"
         }
       ],
-      "days_left": 20
+      "days_left": 17
     },
     {
       "date": "2027/1/14",
@@ -198,7 +198,7 @@
           "photo": "https://image.bvshop.tw/6240/product/6240_6b08f9a046cd2.jpg.webp"
         }
       ],
-      "days_left": 27
+      "days_left": 24
     },
     {
       "date": "2027/1/19",
@@ -211,20 +211,26 @@
           "photo": "https://image.bvshop.tw/6240/product/6240_6b08f9dcddbb4.jpg.webp"
         }
       ],
-      "days_left": 32
+      "days_left": 29
     },
     {
       "date": "2027/1/21",
-      "count": 1,
+      "count": 2,
       "items": [
         {
           "title": "27年7月 心推工坊 進擊的巨人 莎夏 布勞斯 The Final Season ver. 完成品",
           "url": "https://www.asiagoal.com.tw/item/GP043",
           "price": 2085,
           "photo": "https://image.bvshop.tw/6240/product/6240_6abb8adda243d.jpg.webp"
+        },
+        {
+          "title": "27年7月 心推工坊 遊戲王 怪獸之決鬥 人造人電子機器人 完成品",
+          "url": "https://www.asiagoal.com.tw/item/GP010",
+          "price": 1895,
+          "photo": "https://image.bvshop.tw/6240/product/6240_6b24e91f3eb85.jpg.webp"
         }
       ],
-      "days_left": 34
+      "days_left": 31
     },
     {
       "date": "2027/1/29",
@@ -243,20 +249,76 @@
           "photo": "https://image.bvshop.tw/6240/product/6240_6b23a79ca8328.jpg.webp"
         }
       ],
+      "days_left": 39
+    },
+    {
+      "date": "2027/2/1",
+      "count": 3,
+      "items": [
+        {
+          "title": "27年6月 Frame Arms Girl 機甲少女 轟雷2 組裝模型",
+          "url": "https://www.asiagoal.com.tw/item/FG153",
+          "price": 1665,
+          "photo": "https://image.bvshop.tw/6240/product/6240_6b24ea463d7f9.jpg.webp"
+        },
+        {
+          "title": "27年6月 機戰傭兵 EL-PC-00 ALBA STEEL HAZE ORTUS 組裝模型",
+          "url": "https://www.asiagoal.com.tw/item/VI093",
+          "price": 3500,
+          "photo": "https://image.bvshop.tw/6240/product/6240_6b24e8a370316.jpg.webp"
+        },
+        {
+          "title": "27年6月 阿爾卡納蒂亞 呆萌卡納 Q 版 露蜜提雅ReACT-A 暗屬性 組裝模型",
+          "url": "https://www.asiagoal.com.tw/item/AP004",
+          "price": 675,
+          "photo": "https://image.bvshop.tw/6240/product/6240_6b24e9da26bd8.jpg.webp"
+        }
+      ],
       "days_left": 42
     },
     {
+      "date": "2027/2/11",
+      "count": 3,
+      "items": [
+        {
+          "title": "27年7月 CAPCOM CFB 魔物獵人 荒野 護火龍",
+          "url": "https://www.asiagoal.com.tw/item/4976219142847",
+          "price": 5350,
+          "photo": "https://image.bvshop.tw/6240/product/6240_6b24f315d2cef.jpg.webp"
+        },
+        {
+          "title": "27年9月 CAPCOM CFB 魔物獵人 荒野 軟膠模型 雷狼龍",
+          "url": "https://www.asiagoal.com.tw/item/4976219142779",
+          "price": 1585,
+          "photo": "https://image.bvshop.tw/6240/product/6240_6b24f34c6febc.jpg.webp"
+        },
+        {
+          "title": "27年9月 CAPCOM 魔物獵人CFB 盒玩 Plus Vol.31(一中盒6入)",
+          "url": "https://www.asiagoal.com.tw/item/4976219138932",
+          "price": 2380,
+          "photo": "https://image.bvshop.tw/6240/product/6240_6b24f39928d19.jpg.webp"
+        }
+      ],
+      "days_left": 52
+    },
+    {
       "date": "2027/2/18",
-      "count": 1,
+      "count": 2,
       "items": [
         {
           "title": "27年6月 1/72 機戰傭兵 CREST CR-C90U3 DUALFACE Ver. 組裝模型",
           "url": "https://www.asiagoal.com.tw/item/VI101",
           "price": 1725,
           "photo": "https://image.bvshop.tw/6240/product/6240_6b23a8b3f1098.jpg.webp"
+        },
+        {
+          "title": "27年9月 1/7 蔚藍檔案 勘解由小路紫 泳裝Ver. PVC",
+          "url": "https://www.asiagoal.com.tw/item/PV437",
+          "price": 4085,
+          "photo": "https://image.bvshop.tw/6240/product/6240_6b24eb36362e6.jpg.webp"
         }
       ],
-      "days_left": 62
+      "days_left": 59
     }
   ]
 }
